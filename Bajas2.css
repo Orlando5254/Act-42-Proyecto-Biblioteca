@@ -1,0 +1,85 @@
+/* bajas2.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+/* Fondo del sistema con cuadrícula holográfica */
+body {
+    background-color: #050505;
+    background-image: linear-gradient(rgba(0, 255, 255, 0.08) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor tipo terminal - Variante roja para eliminaciones */
+.terminal-container {
+    background-color: rgba(15, 0, 0, 0.9); /* Fondo ligeramente rojo oscuro */
+    border: 2px solid #ff3333;
+    box-shadow: 0 0 20px rgba(255, 51, 51, 0.4), inset 0 0 15px rgba(255, 51, 51, 0.1);
+    padding: 40px;
+    border-radius: 4px;
+    width: 420px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Mensaje de Purga Completada (Rojo brillante) */
+.purge-msg {
+    color: #ff3333;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #ff3333, 0 0 20px rgba(255, 51, 51, 0.5);
+    padding: 20px;
+    border: 1px dashed #ff3333;
+    background-color: rgba(255, 51, 51, 0.05);
+    line-height: 1.5;
+}
+
+/* Mensaje de Error / No encontrado (Ámbar de advertencia) */
+.error-msg {
+    color: #0ff;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px #0ff, 0 0 20px rgba(0, 238, 255, 0.4);
+    padding: 20px;
+    border: 1px dashed #0ff;
+    background-color: rgba(255, 170, 0, 0.05);
+    line-height: 1.5;
+}
+
+/* Botón de retorno (Cian holográfico para salir del peligro) */
+.btn-back {
+    display: inline-block;
+    text-decoration: none;
+    background-color: transparent;
+    color: #ffaa00;
+    border: 2px solid #ffaa00;
+    padding: 12px 20px;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.4);
+    width: 85%;
+}
+
+/* Hover del botón */
+.btn-back:hover {
+    background-color: #ffaa00;
+    color: #000;
+    box-shadow: 0 0 25px #ffaa00;
+}
+
+/* Efecto de pulsación */
+.btn-back:active {
+    transform: scale(0.97);
+}

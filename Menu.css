@@ -1,0 +1,99 @@
+/* Menu.css */
+
+/* Importamos la fuente estilo terminal/computadora */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+/* Fondo del sistema con cuadrícula holográfica */
+body {
+    background-color: #050505;
+    background-image: linear-gradient(rgba(0, 255, 255, 0.08) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 25px 25px;
+    color: #0ff; /* Texto cian neón */
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Título de la Base de Datos */
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    text-shadow: 0 0 10px #0ff, 0 0 25px #0ff;
+    margin-bottom: 40px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Contenedor principal del menú */
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Panel de control */
+.menu {
+    background-color: rgba(0, 12, 20, 0.9);
+    border: 2px solid #0ff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3), inset 0 0 20px rgba(0, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+/* Quitamos los puntos de la lista */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Contenedor de cada opción (ranura del menú) */
+.menu-item {
+    margin-bottom: 15px;
+}
+
+.menu-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Estilo de los botones/opciones */
+.menu-item li {
+    background-color: rgba(255, 0, 255, 0.03);
+    border: 1px solid #f0f; /* Borde Magenta */
+    border-left: 6px solid #f0f; /* Detalle robótico en el lateral */
+    padding: 14px 7px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(255, 0, 255, 0.1);
+}
+
+/* Texto de los botones y enlaces */
+.menu-item li, 
+.menu-item a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 18px;
+    letter-spacing: 3px;
+    display: block; /* Hace que todo el botón sea clickeable */
+    width: 100%;
+}
+
+/* Efecto de sobrecarga/Hover cuando pasas el cursor */
+.menu-item:hover li {
+    background-color: #f0f; /* Se ilumina en magenta */
+    color: #000;
+    box-shadow: 0 0 25px #f0f;
+    border-left-width: 12px; /* La barra lateral se expande */
+    transform: translateX(5px); /* Desplazamiento sutil hacia la derecha */
+}
+
+/* Asegura que el texto dentro del enlace cambie a negro en Hover */
+.menu-item:hover a {
+    color: #000;
+    font-weight: bold;
+}

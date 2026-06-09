@@ -1,0 +1,172 @@
+/* =========================================
+   ESTRUCTURA GENERAL (MAINFRAME)
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    background-color: #050505;
+    background-image: linear-gradient(rgba(0, 255, 255, 0.08) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor principal */
+.terminal-container {
+    background-color: rgba(0, 15, 20, 0.9);
+    border: 2px solid #00aaff;
+    box-shadow: 0 0 20px rgba(0, 170, 255, 0.4), inset 0 0 15px rgba(0, 170, 255, 0.1);
+    padding: 30px;
+    border-radius: 4px;
+    width: 450px;
+    box-sizing: border-box;
+}
+
+.terminal-container h2 {
+    color: #00aaff;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #00aaff;
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-bottom: 1px dashed #00aaff;
+    padding-bottom: 10px;
+}
+
+/* =========================================
+   ALERTA DE ÉXITO (VERDE NEÓN)
+   ========================================= */
+.success-container {
+    background-color: rgba(0, 255, 0, 0.05);
+    border: 2px solid #0f0;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.2), inset 0 0 15px rgba(0, 255, 0, 0.1);
+    padding: 30px;
+    border-radius: 4px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.success-icon {
+    font-size: 50px;
+    color: #0f0;
+    text-shadow: 0 0 15px #0f0;
+    margin-bottom: 10px;
+}
+
+.success-title {
+    color: #0f0;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #0f0;
+    margin-bottom: 10px;
+}
+
+.success-msg {
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   ALERTA DE ERROR (ROJA - CONSISTENTE)
+   ========================================= */
+.error-container {
+    background-color: rgba(20, 0, 0, 0.85);
+    border: 2px solid #ff3333;
+    box-shadow: 0 0 20px rgba(255, 51, 51, 0.4), inset 0 0 15px rgba(255, 51, 51, 0.1);
+    padding: 30px;
+    border-radius: 4px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.error-icon {
+    font-size: 50px;
+    color: #ff3333;
+    text-shadow: 0 0 15px #ff3333;
+    margin-bottom: 10px;
+}
+
+.error-title {
+    color: #ff3333;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #ff3333;
+    margin-bottom: 10px;
+}
+
+.error-msg {
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   BOTONES
+   ========================================= */
+/* =========================================
+   BOTONES (AZUL Y NARANJA)
+   ========================================= */
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Botón Nuevo Registro (Azul Escáner) */
+.btn-action {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: transparent;
+    color: #00aaff;
+    border: 1px solid #00aaff;
+    padding: 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-action:hover {
+    background-color: rgba(0, 170, 255, 0.2);
+    box-shadow: 0 0 15px #00aaff;
+}
+
+/* Botón Volver al Menú / Control Escolar (Naranja) */
+.btn-volver {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: transparent;
+    color: #ffaa00;
+    border: 1px solid #ffaa00;
+    padding: 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-volver:hover {
+    background-color: rgba(255, 170, 0, 0.2);
+    box-shadow: 0 0 15px #ffaa00;
+}
+
+/* Efecto de pulsación */
+.btn-action:active,
+.btn-volver:active {
+    transform: scale(0.98);
+}
